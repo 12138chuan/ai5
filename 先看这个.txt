@@ -1,0 +1,42 @@
+先看这里
+==============================
+
+一、本地打开
+双击 start.bat（推荐，会开本地服务器并自动打开浏览器）。
+也可以双击 index.html 看首页；但 AI 画风页必须用 start.bat 打开，直接双击 painting.html 读不到模型文件。
+
+二、上传到 GitHub 的 ai4
+1. 打开 https://github.com/12138chuan/ai4
+2. Add file → Upload files
+3. 把本文件夹里的所有内容一起拖进去（不要拖 yao-site 这个外层文件夹）
+4. 写 update style studio，点 Commit changes
+5. 等 1–3 分钟，打开 https://12138chuan.github.io/ai4/
+
+三、AI 画风实验室怎么用
+1. 打开「AI 画风」→「投喂一幅画」：上传一张你喜欢的画。
+   没有现成的画，就点「星月夜 / 日出·印象 / 神奈川冲浪里」。
+2. 「决定画什么」：写一句画面描述，或切到「用照片 / 底稿」上传照片。
+3. 「调一下」：画风强度默认 82；越高越像参考画，越低越保留底稿。
+4. 点「开始迁移」，等模型跑完；可以拖动对比条，或下载 PNG。
+
+四、第一次为什么慢
+第一次要加载约 12–18 MB 模型，还要编译 WebGL 着色器，所以会慢；
+同一页面第二次通常几秒。手机建议选 384 尺寸。
+
+五、它不是“复制原画”
+这是开源的任意风格迁移（Magenta / TensorFlow.js），学的是颜色、笔触、纹理；
+不会复制原画内容，也做不到像素级 90%。文字只负责构图，想要更准的构图请上传照片。
+只使用你有权使用的参考图；公版名画可以随便试。
+
+六、文件说明
+index.html       首页
+painting.html    AI 画风实验室
+knowledge.html   知识地图
+homework.html    两次作业
+assets/          样式、脚本、壁纸
+assets/ai/       风格迁移模型 + TensorFlow.js + 公版名画 + 说明
+homework/mlp/    MLP 实验室
+mlp-quest/       小 P 的 MLP 小游戏
+
+七、模型和许可证
+模型、代码来源、Apache-2.0 许可证全文、替换方法都在 assets/ai/README.md。
